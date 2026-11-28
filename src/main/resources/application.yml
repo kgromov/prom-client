@@ -1,0 +1,10 @@
+prom:
+  api:
+    base-url: https://my.prom.ua/api/v1
+    token: ${PROM_API_TOKEN:}
+    language: uk
+
+spring:
+  jackson:
+    deserialization:
+      fail-on-unknown-properties: false
