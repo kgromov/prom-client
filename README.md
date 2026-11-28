@@ -1,6 +1,7 @@
 # prom-client
 
-Spring Boot 4 + `RestClient` client for the Prom.ua seller API (`https://my.prom.ua/api/v1`).
+Spring Boot 4 + `RestClient` client for the Prom.ua seller API (`https://my.prom.ua/api/v1`).   
+[documentation](https://public-api.docs.prom.ua/#/)
 
     export PROM_API_TOKEN=...   # Prom cabinet -> Settings -> API token management
     mvn test
